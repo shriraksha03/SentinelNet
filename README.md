@@ -146,7 +146,7 @@ Through this project, I aim to:
 - OPNsense installation in VirtualBox.
 - Initial firewall access and setup.
 - Initial network connectivity testing.
-- Host network configuration analysis using Windows `ipconfig`.
+- Verified WAN connectivity and management access to the firewall from the host.
 
 ### In Progress
 
@@ -158,7 +158,7 @@ Through this project, I aim to:
 ### Next Steps
 
 - Finalise and validate firewall interfaces.
-- Verify connectivity between the planned network zones.
+- Verify each zone reaches its gateway, DNS and the internet (inter-zone access is deliberately blocked until the Phase 2 policy).
 - Configure DHCP and DNS services.
 - Begin Phase 2: Firewall policy implementation.
 
@@ -174,7 +174,7 @@ Security is an important part of this project, including the way the project its
 - Credentials, passwords, private keys, API tokens and VPN secrets are never included.
 - Raw firewall configuration exports and sensitive backups are excluded.
 - Screenshots and documentation are reviewed before public release.
-- No sensitive host or management access information is intentionally published.
+- Only private lab addressing is published. No credentials, keys, or real network details.
 
 ---
 
